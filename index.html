@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculate your carbon footprint with our simple 4-question assessment. Get personalized suggestions to reduce your environmental impact.">
+    <meta name="keywords" content="carbon footprint, environment, sustainability, climate change, eco-friendly">
+    <meta name="author" content="Carbon Footprint Calculator">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:title" content="🌱 Carbon Footprint Calculator">
+    <meta property="og:description" content="Calculate your carbon footprint with our simple 4-question assessment. Get personalized suggestions to reduce your environmental impact.">
+    <meta property="og:image" content="https://yourdomain.com/carbon-footprint-preview.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourdomain.com/">
+    <meta property="twitter:title" content="🌱 Carbon Footprint Calculator">
+    <meta property="twitter:description" content="Calculate your carbon footprint with our simple 4-question assessment. Get personalized suggestions to reduce your environmental impact.">
+    <meta property="twitter:image" content="https://yourdomain.com/carbon-footprint-preview.png">
+    
+    <title>🌱 Carbon Footprint Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌱 Carbon Footprint Calculator</h1>
+            <p>Track your daily activities and discover ways to reduce your environmental impact</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <h2>Answer these 4 questions to assess your carbon footprint</h2>
+                
+                <div class="habit-group">
+                    <h3>Q1 - Transport</h3>
+                    <p class="question-text">How do you usually commute on most days?</p>
+                    <div class="habit-options">
+                        <label class="habit-option">
+                            <input type="radio" name="transport" value="car">
+                            <span class="option-text">🚗 Car</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="transport" value="bike">
+                            <span class="option-text">🚴 Bike</span>
+                        </div>label>
+                        <label class="habit-option">
+                            <input type="radio" name="transport" value="public">
+                            <span class="option-text">🚌 Public Transport</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="transport" value="walking">
+                            <span class="option-text">🚶 Walking</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="habit-group">
+                    <h3>Q2 - Energy Usage</h3>
+                    <p class="question-text">Do you regularly use air conditioning or heaters at home?</p>
+                    <div class="habit-options">
+                        <label class="habit-option">
+                            <input type="radio" name="energy" value="yes-frequently">
+                            <span class="option-text">❄️🔥 Yes, frequently (most days)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="energy" value="yes-sometimes">
+                            <span class="option-text">🌡️ Yes, sometimes (few times a week)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="energy" value="rarely">
+                            <span class="option-text">🌿 Rarely (only extreme weather)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="energy" value="no">
+                            <span class="option-text">🚫 No, I don't use them</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="habit-group">
+                    <h3>Q3 - Food Habits</h3>
+                    <p class="question-text">How often do you consume meat or packaged food?</p>
+                    <div class="habit-options">
+                        <label class="habit-option">
+                            <input type="radio" name="food" value="often">
+                            <span class="option-text">🥩📦 Often (daily or almost daily)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="food" value="sometimes">
+                            <span class="option-text">🍽️ Sometimes (few times a week)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="food" value="rarely">
+                            <span class="option-text">🥬 Rarely (once a week or less)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="habit-group">
+                    <h3>Q4 - Lifestyle</h3>
+                    <p class="question-text">Do you frequently buy disposable or single-use products?</p>
+                    <div class="habit-options">
+                        <label class="habit-option">
+                            <input type="radio" name="lifestyle" value="yes-frequently">
+                            <span class="option-text">🥤🍽️ Yes, frequently (plastic bottles, takeout containers, etc.)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="lifestyle" value="sometimes">
+                            <span class="option-text">🛍️ Sometimes (when convenient)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="lifestyle" value="rarely">
+                            <span class="option-text">♻️ Rarely (I try to avoid them)</span>
+                        </label>
+                        <label class="habit-option">
+                            <input type="radio" name="lifestyle" value="never">
+                            <span class="option-text">🌱 Never (I use reusable alternatives)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="calculate-btn" class="calculate-btn">Get My Assessment</button>
+                
+                <div class="data-consent" id="data-consent">
+                    <div class="consent-box">
+                        <h4>📊 Help us improve environmental awareness</h4>
+                        <p>Would you like to contribute your anonymous responses to help us understand carbon footprint patterns and improve our recommendations?</p>
+                        <div class="consent-options">
+                            <label class="consent-option">
+                                <input type="checkbox" id="consent-checkbox" checked>
+                                <span>Yes, I consent to sharing my anonymous responses for research purposes</span>
+                            </label>
+                        </div>
+                        <p class="privacy-note">Your data will be stored anonymously and used only for improving environmental recommendations. No personal information is collected.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="results-section" id="results-section" style="display: none;">
+                <h2>Your Carbon Footprint Assessment</h2>
+                
+                <div class="assessment-display">
+                    <div class="footprint-level" id="footprint-level">
+                        <!-- Assessment level will be populated by JavaScript -->
+                    </div>
+                    <div class="footprint-description" id="footprint-description">
+                        <!-- Description will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="impact-areas" id="impact-areas">
+                    <h3>Your biggest impact areas:</h3>
+                    <div id="impact-list">
+                        <!-- Impact areas will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="suggestions" id="suggestions">
+                    <h3>💡 Simple changes you can make today</h3>
+                    <div id="suggestions-list">
+                        <!-- Suggestions will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="encouragement" id="encouragement">
+                    <!-- Encouraging message will be populated by JavaScript -->
+                </div>
+
+                <div class="share-section">
+                    <h3>📢 Share This Tool</h3>
+                    <p>Help others calculate their carbon footprint too!</p>
+                    <div class="share-buttons">
+                        <button onclick="shareOnTwitter()" class="share-btn twitter-btn">
+                            🐦 Share on Twitter
+                        </button>
+                        <button onclick="shareOnFacebook()" class="share-btn facebook-btn">
+                            📘 Share on Facebook
+                        </button>
+                        <button onclick="copyLink()" class="share-btn copy-btn">
+                            🔗 Copy Link
+                        </button>
+                        <button onclick="shareViaEmail()" class="share-btn email-btn">
+                            📧 Share via Email
+                        </button>
+                    </div>
+                </div>
+
+                <div class="data-summary" id="data-summary" style="display: none;">
+                    <h3>📈 Community Impact</h3>
+                    <div class="stats-grid" id="stats-grid">
+                        <!-- Statistics will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="data-management" id="data-management">
+            <details>
+                <summary>📊 Data Management (For Researchers)</summary>
+                <div class="management-content">
+                    <div class="aws-config">
+                        <div class="aws-status">
+                            <div class="status-indicator" id="aws-status-indicator"></div>
+                            <span id="aws-status-text">AWS Integration Status</span>
+                        </div>
+                        <p>Configure AWS integration in script.js by setting API_CONFIG.useAWS = true and updating the endpoint URL.</p>
+                    </div>
+                    
+                    <p>This section provides tools for managing collected data:</p>
+                    <div class="management-buttons">
+                        <button onclick="habitAssessment.exportData()" class="export-btn">
+                            � Export Local Data (JSON)
+                        </button>
+                        <button onclick="habitAssessment.exportDataFromAWS()" class="export-btn">
+                            ☁️ Export AWS Data (JSON)
+                        </button>
+                        <button onclick="habitAssessment.clearData()" class="clear-btn">
+                            🗑️ Clear Local Data
+                        </button>
+                        <button onclick="habitAssessment.showDataSummary()" class="summary-btn">
+                            📈 Show Local Data Summary
+                        </button>
+                    </div>
+                    <div id="data-summary-details" class="data-details"></div>
+                </div>
+            </details>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

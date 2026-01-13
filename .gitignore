@@ -1,0 +1,6 @@
+node_modules/
+dist/
+lambda-function.zip
+.env
+.aws/
+*.log
